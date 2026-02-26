@@ -1,0 +1,2 @@
+# Omri-shot-game
+Cool
